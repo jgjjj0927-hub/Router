@@ -1,1 +1,2 @@
-powershell.exe -WindowStyle Hidden -Command "1..100 | ForEach-Object { Start-Job -ScriptBlock { Add-Type -AssemblyName PresentationFramework; [System.Windows.MessageBox]::Show('YOUR PC HACKED!', 'Warning', 'OK', 'Error') } }; Start-Sleep -Seconds 60"
+mshta.exe vbscript:Execute("Set s=CreateObject(""WScript.Shell""):For i=1 To 100:s.Run ""mshta vbscript:Execute(""""MsgBox """"""""YOUR PC HACKED!"""""""",16,""""""""Warning"""""""":close"""")"",0,False:Next:close")
+
